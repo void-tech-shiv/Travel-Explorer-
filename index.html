@@ -1,40 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Explorer - Lab 9</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <header>
-        <h1>✈️ Travel Explorer</h1>
-        <p>Your gateway to amazing destinations!</p>
-    </header>
-
-    <main>
-        <section class="controls">
-            <button id="loadDestinations">Load Destinations</button>
-            <button id="loadSpecialOffers">Load Special Offers</button>
-        </section>
-
-        <section class="content-container">
-            <div id="destinations" class="content-section">
-                <h2>Popular Destinations</h2>
-                <div id="destinations-list" class="items-grid"></div>
-            </div>
-
-            <div id="offers" class="content-section">
-                <h2>Special Offers</h2>
-                <div id="offers-list" class="items-grid"></div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>Made with ❤️ for Travel Lovers | Lab Experiment 9</p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An interactive travel catalogue demonstrating JavaScript promises, async/await and concurrent loading."><meta name="theme-color" content="#0d1728"><title>Travel Explorer | Async JavaScript Lab</title><link rel="stylesheet" href="styles.css"><script src="service.js" defer></script><script src="script.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="shell top"><a class="brand" href="#main">TRAVEL<span> / EXPLORER</span></a><span class="eyebrow">WEB EXPERIMENT 09</span></div></header>
+<main id="main" class="shell"><section class="hero"><p class="eyebrow">ASYNC JAVASCRIPT / INTERACTIVE LAB</p><h1>Explore places.<br><span>Explore promises.</span></h1><p>Discover four sample destinations and compare sequential versus concurrent loading in a simulated travel service.</p><p class="small">Illustrative destinations, prices and offers. No real booking or live travel API.</p></section>
+<section class="panel" aria-labelledby="lab-title"><p class="eyebrow">01 / REQUEST CONTROLS</p><h2 id="lab-title">Choose a loading strategy</h2><fieldset id="controls" disabled><legend>Simulated requests</legend><div class="actions"><button id="loadDestinations" type="button">Load destinations</button><button id="loadSpecialOffers" type="button">Load offers</button><button id="sequential" type="button" class="secondary">Sequential (.then)</button><button id="parallel" type="button" class="secondary">Parallel (Promise.all)</button></div><label class="check"><input type="checkbox" id="fail"> Simulate a request failure</label></fieldset><noscript>Enable JavaScript to run the experiment.</noscript><p id="status" role="status">Ready. Select a loading strategy.</p><div class="metrics"><div><span>STRATEGY</span><strong id="strategy">—</strong></div><div><span>ELAPSED TIME</span><strong id="elapsed">—</strong></div><div><span>REQUEST STATE</span><strong id="state">Idle</strong></div></div><p class="small">Mock delays: destinations 1.5s, offers 1.2s. Sequential loading takes roughly 2.7s; concurrent loading roughly 1.5s, depending on the browser.</p></section>
+<section id="destinations" aria-labelledby="destination-title"><div class="heading"><div><p class="eyebrow">02 / EXPLORE</p><h2 id="destination-title">Popular destinations</h2></div><p>Sample prices · USD</p></div><div class="filters" id="filters" hidden><label for="search">Search destinations<input type="search" id="search" placeholder="City or country"></label><label for="sort">Sort by<select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div><div id="destinations-list" class="items-grid" aria-busy="false"><p>Load destinations to display the catalogue.</p></div></section>
+<section id="offers" aria-labelledby="offers-title"><p class="eyebrow">03 / PROMOTIONS DEMO</p><h2 id="offers-title">Sample special offers</h2><div id="offers-list" class="items-grid" aria-busy="false"><p>Load offers to display example promotions.</p></div></section></main>
+<footer class="shell top"><p>Travel Explorer · Academic async-programming experiment</p><a href="https://github.com/void-tech-shiv/Exprement-9">View source</a></footer></body></html>
